@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Piano Practice</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#3f6fd8">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Piano">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+</head>
+<body>
+  <header>
+    <a class="brand" href="#/today">🎹 Piano Practice</a>
+    <nav>
+      <a href="#/today" data-route="today">Today</a>
+      <a href="#/warmup" data-route="warmup">Warm-up</a>
+      <a href="#/repertoire" data-route="repertoire">Repertoire</a>
+      <a href="#/theory" data-route="theory">Theory</a>
+    </nav>
+    <div id="metro"></div>
+  </header>
+  <main id="main"></main>
+  <footer>
+    <span id="sync"></span> · <span id="backup"></span>
+    <span class="muted small"> · Data is stored on this device; sign in to cloud sync to share it across devices.</span>
+  </footer>
+  <script src="js/core.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/piano.js"></script>
+  <script src="js/practice.js"></script>
+  <script src="js/repertoire.js"></script>
+  <script src="js/theory.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/sync.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
