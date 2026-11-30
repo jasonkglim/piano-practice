@@ -1,6 +1,6 @@
 // Offline cache: app files are served from cache and refreshed in the background.
 // Bump VERSION when you want to force every device to re-download.
-const VERSION = 'v5';
+const VERSION = 'v6';
 const CACHE = 'piano-practice-' + VERSION;
 const ASSETS = [
   './', 'index.html', 'manifest.webmanifest', 'css/styles.css',
